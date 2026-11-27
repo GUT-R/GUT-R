@@ -14,7 +14,7 @@
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
 ---
-- Im archangello(AKA InAbsentia_dog), you can call me archie (ou Mateus, se for do Brasil). Im learning the basics of programming, and taking the Infoweb course offered by [IFRN - CNAT](https://portal.ifrn.edu.br/campus/natalcentral/), AKA Instituto Federal do Rio Grande do Norte - Campus Natal-Central.
+- Hey, It's me, it's GUT-R. Im learning the basics of programming, and taking the Infoweb course offered by [IFRN - CNAT](https://portal.ifrn.edu.br/campus/natalcentral/), AKA Instituto Federal do Rio Grande do Norte - Campus Natal-Central.
 - Im currently learning :
   - C/C++;
   - Python;
